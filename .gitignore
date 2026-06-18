@@ -1,0 +1,39 @@
+# Byte-compiled / cached files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Logs
+logs/
+ablation_logs/
+wandb/
+swanlog/
+
+# Dataset directories
+datasets/
+
+# Generated data
+**/pseudo_mask/
+**/pred/
+**/infer_results/
+**/fake_*/
+**/ssn/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/

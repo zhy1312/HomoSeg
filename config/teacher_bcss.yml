@@ -1,0 +1,28 @@
+# dataset:
+name: "BCSS-WSSS"  
+data_dir: ""  
+mode: "train" #train, val, test, infer
+split: "fake_1_stable"
+ 
+img_size: 224  
+num_classes: 4  
+batch_size: 16 
+num_workers: 8 
+aug_mode: "all"  #all, weak, strong
+
+# model:
+seg_model: "PSPNet"
+backbone: "timm-resnest200e"
+pretrained: true
+
+# training:
+max_epochs: 100
+cls_layer: "cls_layer4"
+cam_layer: "cam_layer4"
+optimizer: "adam"
+lr: 0.0001
+weight_decay: 0.0001
+loss_function: ["bce", "dice", "l1"]
+task_name: "bcss_run0"
+log_dir: "logs/bcss/teacher_train/"
+seed: 3407
