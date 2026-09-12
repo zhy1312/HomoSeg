@@ -325,7 +325,7 @@ class TeacherTrainer:
                 img = img.to(self.device)
                 label = list(label[0])
                 seg_output, _, _, cam = model(img)
-                output = seg_output[0] * 0.7 + cam[self.cam_layer][0] * 0.3
+                output = (seg_output[0] + cam[self.cam_layer][0]) / 2.0
 
                 if sum(label) == 1:
                     pseudo_mask = np.full(
